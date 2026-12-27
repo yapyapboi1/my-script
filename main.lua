@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://github.com/lelishu/lelishus-himeros-reborn/raw/refs/heads/main/src.lua"))()
+loadstring:https://raw.githubusercontent.com/yapyapboi1/my-script/refs/heads/main/main.lua
